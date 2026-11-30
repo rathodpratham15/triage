@@ -1,0 +1,6 @@
+{
+  "name": "opt-sponsorship-triage",
+  "description": "Deterministic six-gate H-1B sponsorship, role-match, OPT timeline-risk, and US-worksite triage tool for F-1/OPT/STEM-OPT engineering job searches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
